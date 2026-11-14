@@ -1,7 +1,7 @@
 ---
-title: 'mcp: CULT+MATH Decision Briefs'
-link: https://agentalog.com/api/listings/mcp_com_cultmath_decision_briefs_531bba6b
-published: '2026-11-07'
+title: 'mcp: Agimon'
+link: https://agentalog.com/api/listings/mcp_indices_url_agimon_ai_api_v1_mcp_729df5be
+published: '2026-11-14'
 provider: meta-agent-tools
 repo: https://github.com/api-evangelist/meta-agent-tools
 domain: agentalog.com
