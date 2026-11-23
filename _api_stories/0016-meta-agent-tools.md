@@ -1,7 +1,7 @@
 ---
-title: 'mcp: Nexus Politics'
-link: https://agentalog.com/api/listings/mcp_org_nexuspolitics_nexus_politics_88f2445b
-published: '2026-11-14'
+title: 'mcp: Eligian'
+link: https://agentalog.com/api/listings/mcp_io_github_rolandzwaga_eligian_1cd1711a
+published: '2026-11-23'
 provider: meta-agent-tools
 repo: https://github.com/api-evangelist/meta-agent-tools
 domain: agentalog.com

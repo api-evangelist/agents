@@ -1,7 +1,7 @@
 ---
-title: 'mcp: Tennis Analytics MCP'
-link: https://agentalog.com/api/listings/mcp_io_github_sorukumar_tennis_mcp_f2b6d27a
-published: '2026-11-14'
+title: 'mcp: Wwe Event Schedule Tracker'
+link: https://agentalog.com/api/listings/mcp_io_github_mrfentmen_wwe_event_schedule_m_8a707f7c
+published: '2026-11-23'
 provider: meta-agent-tools
 repo: https://github.com/api-evangelist/meta-agent-tools
 domain: agentalog.com

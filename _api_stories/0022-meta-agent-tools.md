@@ -1,7 +1,7 @@
 ---
-title: 'mcp: Antigravity MCP Server'
-link: https://agentalog.com/api/listings/mcp_io_github_x51xxx_antigravity_mcp_server_608ef4ac
-published: '2026-11-14'
+title: 'mcp: x12sdk'
+link: https://agentalog.com/api/listings/mcp_io_github_owgreen_dev_x12sdk_156bed8f
+published: '2026-11-23'
 provider: meta-agent-tools
 repo: https://github.com/api-evangelist/meta-agent-tools
 domain: agentalog.com

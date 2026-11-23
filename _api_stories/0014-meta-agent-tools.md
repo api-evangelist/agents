@@ -1,7 +1,7 @@
 ---
-title: 'mcp: test1211'
-link: https://agentalog.com/api/listings/mcp_indices_url_agent_kkforce_com_quark_ad_m_36aa2dae
-published: '2026-11-14'
+title: 'mcp: Flipkart Scraper'
+link: https://agentalog.com/api/listings/mcp_io_github_sumitrmardy_flipkart_scraper_b9b0e734
+published: '2026-11-23'
 provider: meta-agent-tools
 repo: https://github.com/api-evangelist/meta-agent-tools
 domain: agentalog.com
