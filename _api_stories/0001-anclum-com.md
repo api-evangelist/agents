@@ -1,7 +1,7 @@
 ---
-title: Hela-Ecosystem/hela-mcp-ecosystem
-link: https://anclum.com/en/s/hela-ecosystem-hela-mcp-ecosystem/
-published: '2026-11-23'
+title: priyanshuchawda/google-health-mcp
+link: https://anclum.com/en/s/priyanshuchawda-google-health-mcp/
+published: '2026-11-28'
 provider: anclum-com
 repo: https://github.com/api-evangelist/anclum-com
 domain: anclum.com
