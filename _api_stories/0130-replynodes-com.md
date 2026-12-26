@@ -1,7 +1,7 @@
 ---
-title: Add Web Search to Claude Code and Codex with MCP
-link: https://replynodes.com/blog/add-web-search-claude-code-codex-mcp/
-published: '2026-12-16'
+title: 'How to Choose a Web Crawl MCP Server: 6 Checks'
+link: https://replynodes.com/blog/choose-web-crawl-mcp-server/
+published: '2026-12-23'
 provider: replynodes-com
 repo: https://github.com/api-evangelist/replynodes-com
 domain: replynodes.com
